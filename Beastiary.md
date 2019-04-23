@@ -2,37 +2,36 @@
 
 ## Overworld
 ## Mirror
-`
-| Fossils and Archeology Revival | fossil:fossil.alligator_gar
-| Fossils and Archeology Revival | fossil:fossil.allosaurus
-| Fossils and Archeology Revival | fossil:fossil.ankylosaurus
-| Fossils and Archeology Revival | fossil:fossil.brachiosaurus
-| Fossils and Archeology Revival | fossil:fossil.ceratosaurus
-| Fossils and Archeology Revival | fossil:fossil.coelacanth
-| Fossils and Archeology Revival | fossil:fossil.compsognathus
-| Fossils and Archeology Revival | fossil:fossil.confuciusornis
-| Fossils and Archeology Revival | fossil:fossil.deinonychus
-| Fossils and Archeology Revival | fossil:fossil.dilophosaurus
-| Fossils and Archeology Revival | fossil:fossil.dodo
-| Fossils and Archeology Revival | fossil:fossil.dryosaurus
-| Fossils and Archeology Revival | fossil:fossil.elasmotherium
-| Fossils and Archeology Revival | fossil:fossil.friendlypigzombie
-| Fossils and Archeology Revival | fossil:fossil.gallimimus
-| Fossils and Archeology Revival | fossil:fossil.gastornis
-| Fossils and Archeology Revival | fossil:fossil.henodus
-| Fossils and Archeology Revival | fossil:fossil.icthyosaurus
-| Fossils and Archeology Revival | fossil:fossil.kelenken
-| Fossils and Archeology Revival | fossil:fossil.liopleurodon
-| Fossils and Archeology Revival | fossil:fossil.mammoth
-| Fossils and Archeology Revival | fossil:fossil.megalania
-| Fossils and Archeology Revival | fossil:fossil.megaloceros
-| Fossils and Archeology Revival | fossil:fossil.megalodon
-| Fossils and Archeology Revival | fossil:fossil.megalograptus
-| Fossils and Archeology Revival | fossil:fossil.meganeura
-| Fossils and Archeology Revival | fossil:fossil.mosasaurus
-| Fossils and Archeology Revival | fossil:fossil.nautilus
-| Fossils and Archeology Revival | fossil:fossil.pachycephalosaurus
-| Fossils and Archeology Revival | fossil:fossil.parasaurolophus
+* fossil:fossil.alligator_gar
+* fossil:fossil.allosaurus
+* fossil:fossil.ankylosaurus
+* fossil:fossil.brachiosaurus
+* fossil:fossil.ceratosaurus
+* fossil:fossil.coelacanth
+* fossil:fossil.compsognathus
+* fossil:fossil.confuciusornis
+* fossil:fossil.deinonychus
+* fossil:fossil.dilophosaurus
+* fossil:fossil.dodo
+* fossil:fossil.dryosaurus
+* fossil:fossil.elasmotherium
+* fossil:fossil.friendlypigzombie
+* fossil:fossil.gallimimus
+* fossil:fossil.gastornis
+* fossil:fossil.henodus
+* fossil:fossil.icthyosaurus
+* fossil:fossil.kelenken
+* fossil:fossil.liopleurodon
+* fossil:fossil.mammoth
+* fossil:fossil.megalania
+* fossil:fossil.megaloceros
+* fossil:fossil.megalodon
+* fossil:fossil.megalograptus
+* fossil:fossil.meganeura
+* fossil:fossil.mosasaurus
+* fossil:fossil.nautilus
+* fossil:fossil.pachycephalosaurus
+* fossil:fossil.parasaurolophus
 | Fossils and Archeology Revival | fossil:fossil.phorusrhacos
 | Fossils and Archeology Revival | fossil:fossil.plesiosaur
 | Fossils and Archeology Revival | fossil:fossil.pterosaur
