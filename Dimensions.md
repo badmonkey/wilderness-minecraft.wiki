@@ -13,6 +13,5 @@
 ## Mechanics related Dimensions
 * DarknessLair(-23)
 * Treasure(-34)
--11325
 * Tartarus(418)
 * QuarryDim(-9999)
