@@ -2,7 +2,7 @@
 * Nether(-1)
 * Overworld(0)
 * The End(1)
-* [Mirror(2)](https://minecraft.curseforge.com/projects/overworld-mirror?gameCategorySlug=mc-mods&projectID=303780)
+* [Primal(2)](https://minecraft.curseforge.com/projects/overworld-mirror?gameCategorySlug=mc-mods&projectID=303780)
 * Deep Dark(3)
 * The Void(4) ... ???
 * [Skylands(5)](https://minecraft.curseforge.com/projects/skylands-mod?gameCategorySlug=mc-mods&projectID=262163)
