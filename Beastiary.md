@@ -38,7 +38,7 @@
 * primitivemobs:void_eye
 
 
-## Mirror
+## Primal
 * fossil:fossil.alligator_gar
 * fossil:fossil.allosaurus
 * fossil:fossil.ankylosaurus
