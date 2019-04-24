@@ -37,7 +37,7 @@
 * primitivemobs:void_eye
 
 
-## Mirror
+## Primal
 * fossil:fossil.alligator_gar
 * fossil:fossil.allosaurus
 * fossil:fossil.ankylosaurus
@@ -103,13 +103,11 @@
 * primitivemobs:void_eye
 
 
-## Glacidus (Ice)
-* glacidus:drop_spider
-* glacidus:frigispitor
-* glacidus:merialces
-* glacidus:morprous
-* glacidus:porcali
-* thermalfoundation:blizz
+## Deep Dark
+
+
+## Void
+Nothing
 
 
 ## The Skylands (Air)
@@ -126,6 +124,19 @@
 
 ## The Betweenlands
 Many
+
+
+## Misty World
+
+
+## Glacidus (Ice)
+* glacidus:drop_spider
+* glacidus:frigispitor
+* glacidus:merialces
+* glacidus:morprous
+* glacidus:porcali
+* thermalfoundation:blizz
+
 
 
 ## Not sorted yet
