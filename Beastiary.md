@@ -127,7 +127,6 @@ Many
 
 ## Not sorted yet
 * tconstruct:blueslime
-
 * emberroot:creeper
 * emberroot:deers
 * emberroot:dire_wolf
@@ -149,7 +148,6 @@ Many
 * emberroot:timberwolf
 * emberroot:withercat
 * emberroot:witherwitch
-
 * iceandfire:amphithere
 * iceandfire:cyclops
 * iceandfire:deathworm
@@ -167,8 +165,6 @@ Many
 * iceandfire:seaserpent
 * iceandfire:siren
 * iceandfire:stymphalianbird
-
-
 * minecraft:bat
 * minecraft:blaze
 * minecraft:cave_spider
