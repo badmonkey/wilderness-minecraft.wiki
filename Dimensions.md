@@ -6,6 +6,7 @@
 * Deep Dark(3)
 * The Void(4) ... ???
 * [Skylands(5)](https://minecraft.curseforge.com/projects/skylands-mod?gameCategorySlug=mc-mods&projectID=262163)
+* Wastelands(6) ... ??
 * [The Between Lands(20)](https://minecraft.curseforge.com/projects/angry-pixel-the-betweenlands-mod?gameCategorySlug=mc-mods&projectID=243363)
 * [Misty World(69)](https://minecraft.curseforge.com/projects/misty-world?gameCategorySlug=mc-mods&projectID=271013)
 * [Glacidus(84)](https://minecraft.curseforge.com/projects/glacidus?gameCategorySlug=mc-mods&projectID=286530)
