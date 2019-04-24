@@ -1,6 +1,43 @@
 # Beastiary: Beasts one can encounter in the world
 
 ## Overworld
+### Surface
+* primal:bear_black
+* primal:bear_brown
+* primal:gator
+* primal:shark_hammerhead
+* fossil:fossil.tarslime
+* magnum:horde_spider
+* thermalfoundation:basalz
+* primitivemobs:baby_spider
+* primitivemobs:brain_slime
+* primitivemobs:chameleon
+* primitivemobs:dodo
+* primitivemobs:festive_creeper
+* primitivemobs:filch_lizard
+* primitivemobs:grovesprite
+* primitivemobs:harpy
+* primitivemobs:haunted_tool
+* primitivemobs:lily_lurker
+* primitivemobs:mother_spider
+* primitivemobs:rocket_creeper
+* primitivemobs:skeleton_warrior
+* primitivemobs:support_creeper
+* primitivemobs:traveling_merchant
+* primitivemobs:treasure_slime
+* primitivemobs:trollager
+
+
+### Underground
+* quark:ashen
+* quark:dweller
+* primitivemobs:bewitched_tome
+* primitivemobs:mimic
+* primitivemobs:lost_miner
+* primitivemobs:goblin
+* primitivemobs:void_eye
+
+
 ## Mirror
 * fossil:fossil.alligator_gar
 * fossil:fossil.allosaurus
@@ -15,7 +52,6 @@
 * fossil:fossil.dodo
 * fossil:fossil.dryosaurus
 * fossil:fossil.elasmotherium
-* fossil:fossil.friendlypigzombie
 * fossil:fossil.gallimimus
 * fossil:fossil.gastornis
 * fossil:fossil.henodus
@@ -32,128 +68,148 @@
 * fossil:fossil.nautilus
 * fossil:fossil.pachycephalosaurus
 * fossil:fossil.parasaurolophus
-| Fossils and Archeology Revival | fossil:fossil.phorusrhacos
-| Fossils and Archeology Revival | fossil:fossil.plesiosaur
-| Fossils and Archeology Revival | fossil:fossil.pterosaur
-| Fossils and Archeology Revival | fossil:fossil.quagga
-| Fossils and Archeology Revival | fossil:fossil.sarcosuchus
-| Fossils and Archeology Revival | fossil:fossil.sentrypigman
-| Fossils and Archeology Revival | fossil:fossil.smilodon
-| Fossils and Archeology Revival | fossil:fossil.spinosaurus
-| Fossils and Archeology Revival | fossil:fossil.stegosaurus
-| Fossils and Archeology Revival | fossil:fossil.sturgeon
-| Fossils and Archeology Revival | fossil:fossil.tarslime
-| Fossils and Archeology Revival | fossil:fossil.therizinosaurus
-| Fossils and Archeology Revival | fossil:fossil.titanis
-| Fossils and Archeology Revival | fossil:fossil.triceratops
-| Fossils and Archeology Revival | fossil:fossil.tyrannosaurus
-| Fossils and Archeology Revival | fossil:fossil.velociraptor
-`
+* fossil:fossil.phorusrhacos
+* fossil:fossil.plesiosaur
+* fossil:fossil.pterosaur
+* fossil:fossil.quagga
+* fossil:fossil.sarcosuchus
+* fossil:fossil.smilodon
+* fossil:fossil.spinosaurus
+* fossil:fossil.stegosaurus
+* fossil:fossil.sturgeon
+* fossil:fossil.therizinosaurus
+* fossil:fossil.titanis
+* fossil:fossil.triceratops
+* fossil:fossil.tyrannosaurus
+* fossil:fossil.velociraptor
+
 
 ## Nether
-`
-| Natura                         | natura:babyheatscarspider                 | EntityBabyHeatscarSpider     |   1 |
-| Natura                         | natura:heatscarspider                     | EntityHeatscarSpider         |   0 |
-| Natura                         | natura:imp                                | EntityImp                    |   2 |
-| Natura                         | natura:nitrocreeper
-`
+* creepingnether:pigman
+* natura:babyheatscarspider
+* natura:heatscarspider
+* natura:imp
+* natura:nitrocreeper
+* primal:ovis_atre
+* fossil:fossil.friendlypigzombie
+* fossil:fossil.sentrypigman
+* primitivemobs:sheepman
+* primitivemobs:blazing_juggernaut
+* primitivemobs:flame_spewer
+* quark:wraith
+
 
 ## The End
+* draconicevolution:chaosguardian
+* primitivemobs:void_eye
+
+
 ## Glacidus
-`
-| Glacidus                       | glacidus:drop_spider                      | EntityDropSpider             |   0 |
-| Glacidus                       | glacidus:frigispitor                      | EntityFrigispitor            |   4 |
-| Glacidus                       | glacidus:frigispitor_blob                 | EntityFrigispiterBlob        |   6 |
-| Glacidus                       | glacidus:merialces                        | EntityMerialces              |   2 |
-| Glacidus                       | glacidus:morprous                         | EntityMorprous               |   3 |
-| Glacidus                       | glacidus:porcali 
-`
+* glacidus:drop_spider
+* glacidus:frigispitor
+* glacidus:merialces
+* glacidus:morprous
+* glacidus:porcali
+* thermalfoundation:blizz
+
 
 ## The Skylands
+* iceandfire:firedragon
+* iceandfire:icedragon
+* iceandfire:amphithere
+* iceandfire:hippogryph
+* thermalfoundation:blitz
+
+
 ## The Betweenlands
 Many
 
-## Other
-`
-| Thermal Foundation             | thermalfoundation:basalz
-| Thermal Foundation             | thermalfoundation:blitz
-| Thermal Foundation             | thermalfoundation:blizz
-| EmberRoot Zoo                  | emberroot:creeper
-| EmberRoot Zoo                  | emberroot:deers
-| EmberRoot Zoo                  | emberroot:dire_wolf
-| EmberRoot Zoo                  | emberroot:enderminy
-| EmberRoot Zoo                  | emberroot:fairies
-| EmberRoot Zoo                  | emberroot:fallenmount
-| EmberRoot Zoo                  | emberroot:hero
-| EmberRoot Zoo                  | emberroot:knight_fallen
-| EmberRoot Zoo                  | emberroot:owl
-| EmberRoot Zoo                  | emberroot:rainbow_golem
-| EmberRoot Zoo                  | emberroot:rainbowslime
-| EmberRoot Zoo                  | emberroot:rootsonesprite
-| EmberRoot Zoo                  | emberroot:rootsonespriteboss
-| EmberRoot Zoo                  | emberroot:rootsonespritegreater
-| EmberRoot Zoo                  | emberroot:rootsonespriteling
-| EmberRoot Zoo                  | emberroot:skeleton_frozen
-| EmberRoot Zoo                  | emberroot:slime
-| EmberRoot Zoo                  | emberroot:sprouts
-| EmberRoot Zoo                  | emberroot:timberwolf
-| EmberRoot Zoo                  | emberroot:withercat
-| EmberRoot Zoo                  | emberroot:witherwitch
 
-| Ice and Fire                   | iceandfire:amphithere
-| Ice and Fire                   | iceandfire:cyclops
-| Ice and Fire                   | iceandfire:deathworm
-| Ice and Fire                   | iceandfire:firedragon
-| Ice and Fire                   | iceandfire:gorgon
-| Ice and Fire                   | iceandfire:hippocampus
-| Ice and Fire                   | iceandfire:hippogryph
-| Ice and Fire                   | iceandfire:icedragon
-| Ice and Fire                   | iceandfire:if_cockatrice
-| Ice and Fire                   | iceandfire:if_pixie
-| Ice and Fire                   | iceandfire:if_troll
-| Ice and Fire                   | iceandfire:myrmex_queen
-| Ice and Fire                   | iceandfire:myrmex_royal
-| Ice and Fire                   | iceandfire:myrmex_sentinel
-| Ice and Fire                   | iceandfire:myrmex_soldier
-| Ice and Fire                   | iceandfire:myrmex_worker
-| Ice and Fire                   | iceandfire:seaserpent
-| Ice and Fire                   | iceandfire:siren
-| Ice and Fire                   | iceandfire:stymphalianbird
+## Not sorted yet
+* tconstruct:blueslime
 
-| Quark                          | quark:ashen
-| Quark                          | quark:dweller
-| Quark                          | quark:wraith
+* emberroot:creeper
+* emberroot:deers
+* emberroot:dire_wolf
+* emberroot:enderminy
+* emberroot:fairies
+* emberroot:fallenmount
+* emberroot:hero
+* emberroot:knight_fallen
+* emberroot:owl
+* emberroot:rainbow_golem
+* emberroot:rainbowslime
+* emberroot:rootsonesprite
+* emberroot:rootsonespriteboss
+* emberroot:rootsonespritegreater
+* emberroot:rootsonespriteling
+* emberroot:skeleton_frozen
+* emberroot:slime
+* emberroot:sprouts
+* emberroot:timberwolf
+* emberroot:withercat
+* emberroot:witherwitch
 
-| PrimalCore                     | primal:bear_black
-| PrimalCore                     | primal:bear_brown
-| PrimalCore                     | primal:creeper_nether
-| PrimalCore                     | primal:gator
-| PrimalCore                     | primal:ovis_atre
-| PrimalCore                     | primal:shark_hammerhead
+* iceandfire:amphithere
+* iceandfire:cyclops
+* iceandfire:deathworm
+* iceandfire:gorgon
+* iceandfire:hippocampus
+* iceandfire:hippogryph
+* iceandfire:if_cockatrice
+* iceandfire:if_pixie
+* iceandfire:if_troll
+* iceandfire:myrmex_queen
+* iceandfire:myrmex_royal
+* iceandfire:myrmex_sentinel
+* iceandfire:myrmex_soldier
+* iceandfire:myrmex_worker
+* iceandfire:seaserpent
+* iceandfire:siren
+* iceandfire:stymphalianbird
 
-| Primitive Mobs                 | primitivemobs:baby_spider
-| Primitive Mobs                 | primitivemobs:bewitched_tome
-| Primitive Mobs                 | primitivemobs:blazing_juggernaut
-| Primitive Mobs                 | primitivemobs:brain_slime
-| Primitive Mobs                 | primitivemobs:chameleon
-| Primitive Mobs                 | primitivemobs:dodo
-| Primitive Mobs                 | primitivemobs:festive_creeper
-| Primitive Mobs                 | primitivemobs:filch_lizard
-| Primitive Mobs                 | primitivemobs:flame_spewer
-| Primitive Mobs                 | primitivemobs:goblin
-| Primitive Mobs                 | primitivemobs:grovesprite
-| Primitive Mobs                 | primitivemobs:harpy
-| Primitive Mobs                 | primitivemobs:haunted_tool
-| Primitive Mobs                 | primitivemobs:lily_lurker
-| Primitive Mobs                 | primitivemobs:lost_miner
-| Primitive Mobs                 | primitivemobs:mimic
-| Primitive Mobs                 | primitivemobs:mother_spider
-| Primitive Mobs                 | primitivemobs:rocket_creeper
-| Primitive Mobs                 | primitivemobs:sheepman
-| Primitive Mobs                 | primitivemobs:skeleton_warrior
-| Primitive Mobs                 | primitivemobs:support_creeper
-| Primitive Mobs                 | primitivemobs:traveling_merchant
-| Primitive Mobs                 | primitivemobs:treasure_slime
-| Primitive Mobs                 | primitivemobs:trollager
-| Primitive Mobs                 | primitivemobs:void_eye
-`
+
+* minecraft:bat
+* minecraft:blaze
+* minecraft:cave_spider
+* minecraft:chicken
+* minecraft:cow
+* minecraft:creeper
+* minecraft:donkey
+* minecraft:elder_guardian
+* minecraft:ender_dragon
+* minecraft:enderman
+* minecraft:endermite
+* minecraft:ghast
+* minecraft:giant
+* minecraft:guardian
+* minecraft:horse
+* minecraft:husk
+* minecraft:llama
+* minecraft:magma_cube
+* minecraft:mooshroom
+* minecraft:mule
+* minecraft:ocelot
+* minecraft:parrot
+* minecraft:pig
+* minecraft:polar_bear
+* minecraft:rabbit
+* minecraft:sheep
+* minecraft:shulker
+* minecraft:silverfish
+* minecraft:skeleton
+* minecraft:skeleton_horse
+* minecraft:slime
+* minecraft:snowman
+* minecraft:spider
+* minecraft:squid
+* minecraft:stray
+* minecraft:vex
+* minecraft:witch
+* minecraft:wither
+* minecraft:wither_skeleton
+* minecraft:wolf
+* minecraft:zombie
+* minecraft:zombie_horse
+* minecraft:zombie_pigman
+* minecraft:zombie_villager
