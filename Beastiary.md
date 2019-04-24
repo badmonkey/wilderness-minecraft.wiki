@@ -8,7 +8,6 @@
 * primal:shark_hammerhead
 * fossil:fossil.tarslime
 * magnum:horde_spider
-* thermalfoundation:basalz
 * primitivemobs:baby_spider
 * primitivemobs:brain_slime
 * primitivemobs:chameleon
@@ -38,7 +37,7 @@
 * primitivemobs:void_eye
 
 
-## Primal
+## Mirror
 * fossil:fossil.alligator_gar
 * fossil:fossil.allosaurus
 * fossil:fossil.ankylosaurus
@@ -84,7 +83,7 @@
 * fossil:fossil.velociraptor
 
 
-## Nether
+## Nether (Fire)
 * creepingnether:pigman
 * natura:babyheatscarspider
 * natura:heatscarspider
@@ -104,7 +103,7 @@
 * primitivemobs:void_eye
 
 
-## Glacidus
+## Glacidus (Ice)
 * glacidus:drop_spider
 * glacidus:frigispitor
 * glacidus:merialces
@@ -113,12 +112,16 @@
 * thermalfoundation:blizz
 
 
-## The Skylands
+## The Skylands (Air)
 * iceandfire:firedragon
 * iceandfire:icedragon
 * iceandfire:amphithere
 * iceandfire:hippogryph
 * thermalfoundation:blitz
+
+
+## Wastelands (Earth)
+* thermalfoundation:basalz
 
 
 ## The Betweenlands
