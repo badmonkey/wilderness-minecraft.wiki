@@ -1,1 +1,2 @@
-mining
+* Fossil Digger
+* Obsidian Smasher
