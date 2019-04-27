@@ -1,5 +1,5 @@
 # hillwalker
-Requires
+step-assist
 * agility|32
 * Cost 8
 
