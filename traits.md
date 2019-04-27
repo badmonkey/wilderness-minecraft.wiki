@@ -61,7 +61,7 @@ Crops around the player will grow faster.
 * Cost 8
 
 # hungry_farmer
-Requires
+auto feeds from food in inventory, including any potion effects that food would give.
 * farming|32
 * Cost 8
 
