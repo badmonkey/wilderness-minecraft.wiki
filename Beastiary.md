@@ -8,6 +8,7 @@
 * primal:shark_hammerhead
 * fossil:fossil.tarslime
 * magnum:horde_spider
+* historicizedmedicine:rat
 * primitivemobs:baby_spider
 * primitivemobs:brain_slime
 * primitivemobs:chameleon
@@ -30,6 +31,7 @@
 ### Underground
 * quark:ashen
 * quark:dweller
+* charm:spectre
 * primitivemobs:bewitched_tome
 * primitivemobs:mimic
 * primitivemobs:lost_miner
@@ -223,3 +225,5 @@ Many
 * minecraft:zombie_horse
 * minecraft:zombie_pigman
 * minecraft:zombie_villager
+* historicizedmedicine:apothecarian
+* historicizedmedicine:plaguedoctor
