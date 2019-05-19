@@ -14,6 +14,7 @@
 * obsidian_smasher mining|16
 * perfect_recover building|8 gathering|4 mining|6
 * roadwalk agility|12 building|8
+* robust medicine|4 defense|4
 * safe_port magic|20 agility|16 defense|16
 * sidestep agility|26 defense|20
 * transmutation building|16 magic|16
