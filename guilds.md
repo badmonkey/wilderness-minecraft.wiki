@@ -1,4 +1,0 @@
-
-* Archer
-* Apothecary
-* Swordsman
