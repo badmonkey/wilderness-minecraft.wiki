@@ -4,9 +4,10 @@
 * **Nether**(-1)
 * **Overworld**(0)
 * **The End**(1)
-* Primal(2) .. via DimCtl
+* Primal(2) ... via DimCtl
+* Great Desert(3) ... via Dimctl
+* Skylands(4) ... via DimCtl
 * [The Between Lands(20)](https://minecraft.curseforge.com/projects/angry-pixel-the-betweenlands-mod?gameCategorySlug=mc-mods&projectID=243363)
-* [Skylands(50)](https://minecraft.curseforge.com/projects/skylands-mod?gameCategorySlug=mc-mods&projectID=262163)
 * [Misty World(69)](https://minecraft.curseforge.com/projects/misty-world?gameCategorySlug=mc-mods&projectID=271013)
 * [Glacidus(84)](https://minecraft.curseforge.com/projects/glacidus?gameCategorySlug=mc-mods&projectID=286530)
 
