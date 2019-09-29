@@ -1,4 +1,6 @@
 ## Dimensions
+### The Hunting Grounds(-5)
+* via Hunting dimension
 ### The Void(-3)
 * via DimCtl
 ### Deep Dark(-2)
